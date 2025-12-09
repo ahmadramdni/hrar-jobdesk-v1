@@ -1,0 +1,17 @@
+{
+  "status": "init",
+  "type": "frontend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:5173/",
+  "executionArgs": {
+    "projectName": "hrar-jobdesk-v1",
+    "projectPath": "/Users/ahmadramdani/Documents/ANTIGRAVITY/hrar-jobdesk-v1",
+    "testIds": [],
+    "additionalInstruction": "",
+    "envs": {
+      "API_KEY": "sk-user-WM1OrngZCEfOAeCSBJo08GuXVW4nhz7VKlPh8K7U0WrjW26Lm_5-_tKe5hCC3tAUEFwa5lgAqvHuHi-UhvJVmhTm6C1GRMV_bzT0jPr4DC4Qs5LkwyVALwapIKqXFaswFEM"
+    }
+  },
+  "proxy": "http://744d6006-1bc4-49bb-b6ae-c346b1ecb299:xSvxH2DEQS2TAPDi7ZLUIz1H8qFHl8gv@tun.testsprite.com:8080",
+  "serverPort": 60573
+}

@@ -1,0 +1,56 @@
+{
+  "tech_stack": [
+    "TypeScript",
+    "Hono",
+    "Cloudflare Pages",
+    "Vite",
+    "JSX/TSX"
+  ],
+  "features": [
+    {
+      "name": "Dashboard",
+      "description": "Main dashboard page with Hero Section, Stats Grid showing recruitment metrics, Kanban pipeline preview, and daily Jobdesk task preview with progress bar",
+      "files": ["src/index.tsx"]
+    },
+    {
+      "name": "Recruitment Pipeline",
+      "description": "Full Kanban board visualization for candidate tracking through stages: Screening, Interview, User Review, Offering, Onboarding. Includes search functionality and Import/Export buttons",
+      "files": ["src/index.tsx"]
+    },
+    {
+      "name": "Jobdesk Management",
+      "description": "Daily task monitoring system with checklist UI, status indicators (To Do, In Progress, Done), tabs for filtering, and team progress summary for owner view",
+      "files": ["src/index.tsx"]
+    },
+    {
+      "name": "Team Overview",
+      "description": "HR team member table displaying task assignments, completion counts, and progress bars for each team member",
+      "files": ["src/index.tsx"]
+    },
+    {
+      "name": "Sidebar Navigation",
+      "description": "Fixed sidebar component with navigation links to Dashboard, Recruitment, Jobdesk, Team, and Settings pages",
+      "files": ["src/index.tsx"]
+    },
+    {
+      "name": "Hero Section",
+      "description": "Mining-themed hero banner with gradient background, badge, title with gradient text, and subtitle",
+      "files": ["src/index.tsx"]
+    },
+    {
+      "name": "Industrial Icons",
+      "description": "Custom SVG icon components for industrial/mining theme - includes Dashboard, Users, Pipeline, Task, Search, Import, Export, Settings icons",
+      "files": ["src/components/Icons.tsx"]
+    },
+    {
+      "name": "Design System",
+      "description": "Complete CSS design system with mining theme colors (#EB4B26 primary, #FF977D secondary), Space Grotesk typography, dark industrial backgrounds, and responsive layouts",
+      "files": ["public/static/style.css"]
+    },
+    {
+      "name": "JSX Renderer",
+      "description": "Hono JSX renderer middleware with SEO meta tags, Google Fonts integration, and responsive viewport",
+      "files": ["src/renderer.tsx"]
+    }
+  ]
+}

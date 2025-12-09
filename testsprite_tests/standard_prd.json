@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "project": "HR Command Center & Task Monitoring System",
+    "date": "2025-12-05",
+    "prepared_by": "Software Development Manager"
+  },
+  "product_overview": "HR Command Center & Task Monitoring System adalah internal web portal untuk tim HR perusahaan mining yang menyediakan monitoring real-time pada pipeline rekrutmen serta jobdesk harian tim, dengan tampilan tematik industri tambang yang cepat dan responsif.",
+  "core_goals": [
+    "Menyediakan visibility real-time status rekrutmen dan tugas harian tim HR.",
+    "Mendukung kecepatan akses tinggi dengan render sisi server menggunakan Hono dan Cloudflare Pages.",
+    "Membangun identitas produk dengan UI bertema industri tambang yang profesional dan mudah digunakan oleh Owner dan HR Staff."
+  ],
+  "key_features": [
+    "Dashboard utama dengan Hero Section bertema mining, Stat Grid metrik rekrutmen, preview Kanban pipeline, dan pratinjau jobdesk harian dengan progress bar.",
+    "Visualisasi lengkap Recruitment Pipeline menggunakan Kanban Board dengan 5 tahap: Screening, Interview, User Review, Offering, dan Onboarding, termasuk fitur pencarian dan import/export data.",
+    "Jobdesk Monitoring dengan daftar daily task per HR staff, status filter tab, fitur pencarian tugas, summary progres tim untuk Owner, dan kemampuan menambah tugas serta export laporan.",
+    "Team Management dengan tabel anggota HR, statistik tugas dan progress bar individual setiap anggota.",
+    "Sidebar Navigation dengan link ke halaman utama seperti Dashboard, Recruitment, Jobdesk, Team dan Settings.",
+    "Desain sistem warna industrial mining dengan aksen oranye, tipografi Space Grotesk, dan ikon custom bertema tambang.",
+    "Fitur import CSV dan Excel untuk data kandidat dan tugas, serta export dalam format Excel dan PDF.",
+    "Optimalisasi performa dengan target waktu muat halaman < 1 detik dan Lighthouse performance > 90."
+  ],
+  "user_flow_summary": [
+    "User membuka Dashboard untuk melihat metrik rekrutmen dan tugas harian secara cepat dengan tampilan snapshot.",
+    "User mengakses halaman Recruitment untuk mengelola kandidat melalui Kanban pipeline, serta menggunakan fitur pencarian dan import/export data.",
+    "User mengunjungi halaman Jobdesk untuk memonitor dan mengelola tugas harian, menggunakan tab status untuk filter dan melakukan pencarian tugas.",
+    "Owner mengakses halaman Team untuk memantau aktivitas dan progress anggota HR melalui tabel dan progress bar.",
+    "User bernavigasi ke halaman Settings untuk konfigurasi (fitur planned)."
+  ],
+  "validation_criteria": [
+    "Tiap halaman utama (Dashboard, Recruitment, Jobdesk, Team) dapat diakses dan menampilkan data sesuai spesifikasi dengan performa render sisi server optimal.",
+    "Fitur pencarian di Recruitment dan Jobdesk berhasil memfilter data dengan akurat dalam waktu singkat.",
+    "Proses import dan export data berjalan tanpa error dan sesuai format yang ditentukan (CSV, Excel, PDF).",
+    "Progress bar dan status task diperbarui secara real-time sesuai perubahan tugas dan kandidat.",
+    "Sidebar navigasi menampilkan link aktif dan memudahkan perpindahan antar halaman.",
+    "Desain UI konsisten dengan design system bertema mining dan memenuhi standar warna, tipografi, serta ikonografi.",
+    "Waktu muat halaman memenuhi target performa (<1 detik), dan Lighthouse audit menunjukkan nilai >90."
+  ],
+  "code_summary": {
+    "tech_stack": [
+      "TypeScript",
+      "Hono",
+      "Cloudflare Pages",
+      "Vite",
+      "JSX/TSX"
+    ],
+    "features": [
+      {
+        "name": "Dashboard",
+        "description": "Main dashboard page with Hero Section, Stats Grid showing recruitment metrics, Kanban pipeline preview, and daily Jobdesk task preview with progress bar",
+        "files": [
+          "src/index.tsx"
+        ]
+      },
+      {
+        "name": "Recruitment Pipeline",
+        "description": "Full Kanban board visualization for candidate tracking through stages: Screening, Interview, User Review, Offering, Onboarding. Includes search functionality and Import/Export buttons",
+        "files": [
+          "src/index.tsx"
+        ]
+      },
+      {
+        "name": "Jobdesk Management",
+        "description": "Daily task monitoring system with checklist UI, status indicators (To Do, In Progress, Done), tabs for filtering, and team progress summary for owner view",
+        "files": [
+          "src/index.tsx"
+        ]
+      },
+      {
+        "name": "Team Overview",
+        "description": "HR team member table displaying task assignments, completion counts, and progress bars for each team member",
+        "files": [
+          "src/index.tsx"
+        ]
+      },
+      {
+        "name": "Sidebar Navigation",
+        "description": "Fixed sidebar component with navigation links to Dashboard, Recruitment, Jobdesk, Team, and Settings pages",
+        "files": [
+          "src/index.tsx"
+        ]
+      },
+      {
+        "name": "Hero Section",
+        "description": "Mining-themed hero banner with gradient background, badge, title with gradient text, and subtitle",
+        "files": [
+          "src/index.tsx"
+        ]
+      },
+      {
+        "name": "Industrial Icons",
+        "description": "Custom SVG icon components for industrial/mining theme - includes Dashboard, Users, Pipeline, Task, Search, Import, Export, Settings icons",
+        "files": [
+          "src/components/Icons.tsx"
+        ]
+      },
+      {
+        "name": "Design System",
+        "description": "Complete CSS design system with mining theme colors (#EB4B26 primary, #FF977D secondary), Space Grotesk typography, dark industrial backgrounds, and responsive layouts",
+        "files": [
+          "public/static/style.css"
+        ]
+      },
+      {
+        "name": "JSX Renderer",
+        "description": "Hono JSX renderer middleware with SEO meta tags, Google Fonts integration, and responsive viewport",
+        "files": [
+          "src/renderer.tsx"
+        ]
+      }
+    ]
+  }
+}

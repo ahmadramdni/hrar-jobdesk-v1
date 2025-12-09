@@ -1,0 +1,401 @@
+[
+  {
+    "id": "TC001",
+    "title": "Dashboard Page Load Performance",
+    "description": "Verify that the Dashboard page loads within 1 second and meets Lighthouse performance score > 90.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to the Dashboard page"
+      },
+      {
+        "type": "assertion",
+        "description": "Measure page load time and verify it is under 1 second"
+      },
+      {
+        "type": "assertion",
+        "description": "Run Lighthouse audit and verify performance score is above 90"
+      }
+    ]
+  },
+  {
+    "id": "TC002",
+    "title": "Recruitment Pipeline Kanban Board Display",
+    "description": "Ensure that the recruitment pipeline Kanban board displays all five stages correctly with candidate cards visible.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Recruitment page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify Kanban board shows columns for Screening, Interview, User Review, Offering, and Onboarding"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify candidate cards are displayed in their respective stages"
+      }
+    ]
+  },
+  {
+    "id": "TC003",
+    "title": "Recruitment Pipeline Search Functionality",
+    "description": "Validate that searching candidates on the Recruitment page filters results accurately and timely.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Recruitment page"
+      },
+      {
+        "type": "action",
+        "description": "Enter a candidate name or keyword into the search bar"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify that only matching candidate cards are shown"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify search results are updated within an acceptable short time"
+      }
+    ]
+  },
+  {
+    "id": "TC004",
+    "title": "Recruitment Data Import",
+    "description": "Test CSV and Excel files import for candidate data on the Recruitment page without errors and with correct data mapping.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Recruitment page"
+      },
+      {
+        "type": "action",
+        "description": "Use import button to upload valid CSV file with candidates"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify candidates are added correctly to the pipeline with accurate fields"
+      },
+      {
+        "type": "action",
+        "description": "Repeat import using a valid Excel file"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify no errors occur and candidates load correctly"
+      },
+      {
+        "type": "action",
+        "description": "Attempt importing corrupted/incorrect format file"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify system handles error gracefully with user-friendly message"
+      }
+    ]
+  },
+  {
+    "id": "TC005",
+    "title": "Recruitment Data Export",
+    "description": "Verify export functionality outputs candidate data in valid Excel and PDF formats correctly.",
+    "category": "functional",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Recruitment page"
+      },
+      {
+        "type": "action",
+        "description": "Click export button and select Excel format"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify Excel file downloads and contains correct candidate data"
+      },
+      {
+        "type": "action",
+        "description": "Click export button and select PDF format"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify PDF file downloads properly formatted with all candidate details"
+      }
+    ]
+  },
+  {
+    "id": "TC006",
+    "title": "Jobdesk Daily Task Filtering by Status",
+    "description": "Verify the Jobdesk page filters tasks accurately by statuses To Do, In Progress, and Done using tabs.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Jobdesk page"
+      },
+      {
+        "type": "action",
+        "description": "Click status filter tabs: 'To Do', 'In Progress', and 'Done'"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify that only tasks with selected status are visible"
+      }
+    ]
+  },
+  {
+    "id": "TC007",
+    "title": "Jobdesk Task Search Functionality",
+    "description": "Validate that searching within Jobdesk filtering returns correct results promptly.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Jobdesk page"
+      },
+      {
+        "type": "action",
+        "description": "Enter task keyword into the search input"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify displayed tasks are filtered correctly to match the search keyword"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify search results refresh quickly without lag"
+      }
+    ]
+  },
+  {
+    "id": "TC008",
+    "title": "Jobdesk Task Status Update and Real-time Progress Bar",
+    "description": "Ensure that updating task status reflects immediately, and team progress bar updates in real time.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Jobdesk page"
+      },
+      {
+        "type": "action",
+        "description": "Change a task status (e.g., To Do to In Progress)"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify task status updates visually and in data"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify team's overall progress bar updates immediately to reflect change"
+      }
+    ]
+  },
+  {
+    "id": "TC009",
+    "title": "Jobdesk New Task Addition",
+    "description": "Test the ability to add a new daily task and verify it appears correctly in the Jobdesk list and summary.",
+    "category": "functional",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Jobdesk page"
+      },
+      {
+        "type": "action",
+        "description": "Use add task form to create a new task with valid details"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify new task appears in the correct task list"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify task count and progress summary reflect the addition"
+      }
+    ]
+  },
+  {
+    "id": "TC010",
+    "title": "Jobdesk Data Import and Export",
+    "description": "Validate import of daily tasks from CSV/Excel and export of jobdesk reports in Excel/PDF operate correctly and handle errors.",
+    "category": "functional",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Jobdesk page"
+      },
+      {
+        "type": "action",
+        "description": "Import valid CSV file of daily tasks"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify tasks imported correctly without data loss"
+      },
+      {
+        "type": "action",
+        "description": "Import Excel file with invalid format"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify appropriate error message is shown"
+      },
+      {
+        "type": "action",
+        "description": "Export daily tasks report as Excel"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify exported file is downloadable and data matches current tasks"
+      },
+      {
+        "type": "action",
+        "description": "Export daily tasks report as PDF"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify PDF is generated and formatted correctly"
+      }
+    ]
+  },
+  {
+    "id": "TC011",
+    "title": "Team Overview Member Data Display",
+    "description": "Verify Team page shows accurate member info, task statistics, and progress bars for each HR staff.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Team page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify table displays all team members"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify each member’s task counts and progress bars are accurate and correspond to real data"
+      }
+    ]
+  },
+  {
+    "id": "TC012",
+    "title": "Sidebar Navigation Links and Active State",
+    "description": "Ensure sidebar navigation displays all page links and highlights the active page correctly.",
+    "category": "ui",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Observe sidebar navigation on any page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify sidebar shows links to Dashboard, Recruitment, Jobdesk, Team, and Settings"
+      },
+      {
+        "type": "action",
+        "description": "Click each sidebar link to navigate to respective page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify page content changes accordingly"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify active link is visually distinct and matches current page"
+      }
+    ]
+  },
+  {
+    "id": "TC013",
+    "title": "UI Design Consistency Across Pages",
+    "description": "Verify that all pages maintain industrial mining theme colors, Space Grotesk typography, and custom icons in correct places.",
+    "category": "ui",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate through Dashboard, Recruitment, Jobdesk, Team, and Settings pages"
+      },
+      {
+        "type": "assertion",
+        "description": "Check color scheme uses #EB4B26 and #FF977D accents, dark backgrounds consistent with mining theme"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify all typography uses Space Grotesk font family"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify presence of custom mining themed icons in header, buttons, and navigation"
+      }
+    ]
+  },
+  {
+    "id": "TC014",
+    "title": "Recruitment and Jobdesk Real-time Data Synchronization",
+    "description": "Test that updates in tasks or candidates reflect across dashboard and other relevant views in real time without page reload.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Update status of a candidate in Recruitment pipeline"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify updated status is reflected immediately in Dashboard stat grid and Kanban preview"
+      },
+      {
+        "type": "action",
+        "description": "Update a task status or add new task in Jobdesk"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify Dashboard task preview and Team progress summary update in real time"
+      }
+    ]
+  },
+  {
+    "id": "TC015",
+    "title": "Error Handling for Invalid Input and Network Issues",
+    "description": "Verify system displays appropriate error messages and behaves gracefully for invalid data inputs and network failures on import/export and data update operations.",
+    "category": "error handling",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Attempt importing file with unsupported format or corrupted data"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify user receives clear error message without app crash"
+      },
+      {
+        "type": "action",
+        "description": "Simulate network failure during import/export or data update"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify system retries or shows meaningful error and allows retry"
+      }
+    ]
+  }
+]
